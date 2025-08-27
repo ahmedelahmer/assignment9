@@ -1,0 +1,67 @@
+body{
+    background-color: #f7ecde;
+   
+
+}
+h1{
+    font-family: "Pacifico", cursive;
+    background: linear-gradient( transparent 50%, rgb(238, 195, 101) 50% );
+    width: fit-content;
+    margin: auto;
+    
+}
+h1:hover{
+    background: linear-gradient( rgb(238, 195, 101) 50% );
+    transition-duration:  5s;
+}
+
+
+.line{
+    border: black 1px dashed;
+    width: 75%;
+    margin: auto;
+}
+h2{
+    color: green;
+}
+span{
+    color: rgb(179, 216, 77);
+}
+
+label{
+position: relative;
+left:240px;
+color: black;
+font-size: 18px;
+font-weight: bold;
+}
+
+.button1{
+    background-color: rgba(235, 69, 9, 0.911);
+    width: 170px;
+    height: 45px;
+    border:none;
+    color:white;
+    border-radius: 10px;
+    
+}
+.button1:hover{
+     background-color: rgb(180, 52, 5);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
